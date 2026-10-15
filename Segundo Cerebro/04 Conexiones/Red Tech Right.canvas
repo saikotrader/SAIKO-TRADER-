@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {"id":"thiel","type":"file","file":"02 Personas/Peter Thiel.md","x":0,"y":0,"width":360,"height":240,"color":"4"},
+    {"id":"vance","type":"file","file":"02 Personas/JD Vance.md","x":520,"y":0,"width":360,"height":240,"color":"1"},
+    {"id":"yarvin","type":"file","file":"02 Personas/Curtis Yarvin.md","x":260,"y":-380,"width":360,"height":240,"color":"5"},
+    {"id":"land","type":"file","file":"02 Personas/Nick Land.md","x":-420,"y":-380,"width":360,"height":240,"color":"6"},
+    {"id":"girard","type":"file","file":"02 Personas/René Girard.md","x":0,"y":360,"width":300,"height":160},
+    {"id":"andreessen","type":"file","file":"02 Personas/Marc Andreessen.md","x":-480,"y":40,"width":300,"height":160}
+  ],
+  "edges": [
+    {"id":"e1","fromNode":"thiel","fromSide":"right","toNode":"vance","toSide":"left","label":"mentor + ~15 M USD (2022)","color":"1"},
+    {"id":"e2","fromNode":"thiel","fromSide":"top","toNode":"yarvin","toSide":"bottom","label":"financia Urbit/Tlon (2013)"},
+    {"id":"e3","fromNode":"yarvin","fromSide":"right","toNode":"vance","toSide":"top","label":"RAGE, podcast 2021"},
+    {"id":"e4","fromNode":"yarvin","fromSide":"left","toNode":"land","toSide":"right","label":"ideas NRx → Dark Enlightenment; se conocen 2026"},
+    {"id":"e5","fromNode":"land","fromSide":"bottom","toNode":"thiel","toSide":"left","label":"cita ensayo 2009"},
+    {"id":"e6","fromNode":"girard","fromSide":"top","toNode":"thiel","toSide":"bottom","label":"maestro"},
+    {"id":"e7","fromNode":"land","fromSide":"bottom","toNode":"andreessen","toSide":"top","label":"'santo patrono' 2023"},
+    {"id":"e8","fromNode":"andreessen","fromSide":"right","toNode":"thiel","toSide":"left","label":"aliados"}
+  ]
+}
